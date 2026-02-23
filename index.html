@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пример адаптивного лендинга для урока по Responsive/Adaptive, Viewport и Media Queries">
+  <title>Adaptive Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero section-shell">
+    <nav class="topbar">
+      <div class="logo">Adaptive<span>Lab</span></div>
+      <ul class="menu">
+        <li><a href="#story">История</a></li>
+        <li><a href="#design">Дизайн</a></li>
+        <li><a href="#team">Команда</a></li>
+        <li><a href="#contact">Контакт</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__content">
+      <div>
+        <p class="eyebrow">Урок №10 • Responsive / Adaptive</p>
+        <h1>Презентабельный адаптивный лендинг для демонстрации студентам</h1>
+        <p class="lead">
+          Этот макет специально сделан как учебный пример: крупная типографика, выразительные изображения,
+          гибкая сетка и понятные media queries. На большом экране блоки выглядят как журнальная верстка,
+          а на планшете и телефоне перестраиваются в удобный вертикальный сценарий чтения.
+        </p>
+        <div class="hero__stats">
+          <div>
+            <span>4</span>
+            <p>секции с фото</p>
+          </div>
+          <div>
+            <span>3</span>
+            <p>брейкпоинта</p>
+          </div>
+          <div>
+            <span>100%</span>
+            <p>адаптивная сетка</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__card">
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80" alt="Горный пейзаж с озером">
+        <div class="hero__card-caption">
+          <h2>Visual-first layout</h2>
+          <p>
+            Карточка в hero-блоке показывает, как изображение и текст могут сосуществовать в одной композиции,
+            не ломая структуру страницы при уменьшении ширины экрана.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="story" class="feature section-shell">
+      <div class="feature__image">
+        <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80" alt="Современный интерьер с мягким светом">
+      </div>
+      <div class="feature__text">
+        <p class="eyebrow">Блок 1</p>
+        <h2>История пространства и атмосферы</h2>
+        <p>
+          Хороший лендинг рассказывает не только о продукте, но и о настроении. В этом блоке сделан акцент
+          на длинном тексте, чтобы студенты увидели, как правильно работает ритм: крупный заголовок, читаемый
+          абзац, расстояния между элементами и контраст между светлым текстовым полем и насыщенной фотографией.
+        </p>
+        <p>
+          При адаптации этот блок особенно удобен для объяснения принципа «content first»: сначала мы заботимся
+          о логике чтения, затем о декоративной композиции. На широких экранах изображение и текст располагаются
+          рядом, а на мобильных устройствах переходят в одну колонку, сохраняя визуальную иерархию.
+        </p>
+      </div>
+    </section>
+
+    <section id="design" class="feature feature--reverse section-shell">
+      <div class="feature__image">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Дорога в горах на закате">
+      </div>
+      <div class="feature__text">
+        <p class="eyebrow">Блок 2</p>
+        <h2>Дизайн, который «дышит» на любом экране</h2>
+        <p>
+          Второй блок показывает зеркальную композицию. Это полезный прием для лендингов: чередование
+          фото и текста помогает удерживать внимание и делает длинную страницу визуально разнообразной.
+          Здесь можно обсудить со студентами работу `grid`, `gap`, максимальной ширины контента и адаптивной типографики.
+        </p>
+        <p>
+          Обратите внимание на масштаб изображений: они заполняют контейнер через `object-fit: cover`, поэтому
+          карточки выглядят аккуратно даже при изменении пропорций. Такой прием часто используется в коммерческой
+          верстке, когда важно сохранить презентабельность без ручной подгонки каждой картинки.
+        </p>
+      </div>
+    </section>
+
+    <section id="team" class="feature section-shell">
+      <div class="feature__image">
+        <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80" alt="Люди работают вместе за большим столом">
+      </div>
+      <div class="feature__text">
+        <p class="eyebrow">Блок 3</p>
+        <h2>Команда, процесс и понятная структура контента</h2>
+        <p>
+          В третьем блоке текст еще более объемный, чтобы можно было проверить читаемость на разных ширинах
+          экрана. Для адаптивной верстки важно не только «уменьшить элементы», но и контролировать длину строки:
+          слишком длинные строки на desktop утомляют, а слишком узкие на mobile создают рваный ритм чтения.
+        </p>
+        <p>
+          Поэтому в примере ограничена ширина текстового контейнера, а размеры шрифтов меняются по брейкпоинтам.
+          Это наглядно показывает студентам, что responsive-подход касается не только сетки, но и типографики,
+          отступов, плотности интерфейса и даже эмоционального восприятия страницы.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="cta section-shell">
+      <div class="cta__content">
+        <p class="eyebrow">Блок 4</p>
+        <h2>Финальный экран с акцентом на действие</h2>
+        <p>
+          Заключительный блок завершает историю и показывает, как оформить «call to action» в адаптивном формате.
+          На desktop элементы выстраиваются в две колонки с большой фотографией, а на мобильных устройствах
+          кнопки становятся шире и располагаются друг под другом, чтобы ими было удобно пользоваться пальцем.
+        </p>
+        <p>
+          Этот экран можно использовать на уроке для демонстрации практических тем: `clamp()` для шрифтов,
+          `media queries` для переключения сетки и подхода mobile-friendly, а также семантической структуры страницы.
+        </p>
+        <div class="cta__actions">
+          <a class="btn btn--primary" href="#">Открыть демо</a>
+          <a class="btn btn--ghost" href="#">Скачать шаблон</a>
+        </div>
+      </div>
+
+      <div class="cta__image">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1400&q=80" alt="Панорамный вид на горы и облака">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
